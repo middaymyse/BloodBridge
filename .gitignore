@@ -1,0 +1,11 @@
+build/
+cmake-build-*/
+*.exe
+*.o
+*.obj
+*.dll
+*.user
+.DS_Store
+data/*.txt
+.qtcreator/
+.vscode/
