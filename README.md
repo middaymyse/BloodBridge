@@ -61,7 +61,7 @@ BloodBridge/
 
 1. Install Qt 6 and Qt Creator with a compatible C++ compiler.
 2. Clone this repository:
-   `git clone https://github.com/midd aymyse/BloodBridge.git`
+   `git clone https://github.com/middaymyse/BloodBridge.git`
 3. Open the project in Qt Creator using `CMakeLists.txt`.
 4. Select a compatible Qt kit.
 5. Configure, build, and run the project.
