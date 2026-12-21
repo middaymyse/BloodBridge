@@ -66,18 +66,12 @@ BloodBridge/
 4. Select a compatible Qt kit.
 5. Configure, build, and run the project.
 
-## 👥 Team Members
 
-- Avni Porwal
-- Anshul Singh Bisht
-- Manish Sharma
-- Kareena Sah
+## 👩‍💻 Developer
 
-## 🎓 Academic Project
+**Developed independently by Kareena Sah.**
 
-Developed as a Data Structures and Algorithms project.
-
-**Supervisor:** Dr. Santosh Ray
+This project was designed and implemented as an individual Data Structures and Algorithms project using C++, Qt 6, and various data structures and algorithms.
 
 ---
 
