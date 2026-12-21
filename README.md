@@ -114,7 +114,7 @@ BloodBridge/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/midd aymyse/BloodBridge.git
+git clone https://github.com/middaymyse/BloodBridge.git
 ```
 
 **2. Open the project**
